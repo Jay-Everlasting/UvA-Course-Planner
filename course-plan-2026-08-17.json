@@ -1,0 +1,96 @@
+{
+  "custom": [
+    {
+      "id": "u1786994399848",
+      "name": "Machine Learning for Physics and Astronomy",
+      "ec": 6,
+      "uni": "UvA",
+      "block": 5,
+      "tag": "aiml",
+      "type": "elective",
+      "url": "https://studiegids.uva.nl/en/courses/2026/1/58663"
+    },
+    {
+      "id": "u1786994439723",
+      "name": "Experimental Design and Data Analysis",
+      "ec": 6,
+      "uni": "VU",
+      "block": 4,
+      "tag": "aiml",
+      "type": "elective",
+      "url": "https://studiegids.vu.nl/en/2026-2027/courses/X_405078"
+    },
+    {
+      "id": "u1786996444678",
+      "name": "Compiler Construction",
+      "ec": 6,
+      "uni": "UvA",
+      "block": 4,
+      "tag": "dev",
+      "type": "extra",
+      "url": "https://studiegids.uva.nl/en/courses/2026/1/60464"
+    },
+    {
+      "id": "u1786996517946",
+      "name": "Multi-Core Processor Systems",
+      "ec": 6,
+      "uni": "UvA",
+      "block": 4,
+      "tag": "dev",
+      "type": "extra",
+      "url": "https://studiegids.uva.nl/en/courses/2026/1/59236"
+    }
+  ],
+  "placed": {
+    "ics": 1,
+    "na": 1,
+    "ss": 1,
+    "css": 1,
+    "ps": 1,
+    "ec": 2,
+    "plps": 1,
+    "cf": 1,
+    "da": 1,
+    "ds": 2,
+    "hpcbd": 2,
+    "acce": 1,
+    "mlqs": 2,
+    "spf": 2,
+    "abm": 1,
+    "ml1": 1,
+    "u1786994399848": 2,
+    "ced": 2,
+    "sc": 2,
+    "ppp": 2,
+    "u1786996444678": 1
+  },
+  "thesisTag": "other",
+  "overrides": {
+    "spf": {
+      "name": "Stochastic Processes for Finance",
+      "ec": 6,
+      "uni": "VU",
+      "block": 1,
+      "tag": "quant",
+      "type": "elective"
+    },
+    "abm": {
+      "name": "Agent-Based Modelling",
+      "ec": 6,
+      "uni": "UvA",
+      "block": 6,
+      "tag": "aiml",
+      "type": "restricted"
+    }
+  },
+  "deleted": [
+    "pmms"
+  ],
+  "noCount": [
+    "ppp",
+    "u1786994399848",
+    "mlqs",
+    "ec",
+    "sc"
+  ]
+}
